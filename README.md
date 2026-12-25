@@ -1,7 +1,9 @@
 <!-- Profile README for github.com/singhrishabhj -->
 
 <h1 align="center">Hi, I'm Rishabh Singh 👋</h1>
-<h3 align="center">SDET / QA Automation | Manual Testing | Project & Team Coordination</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1100&color=2F81F7&center=true&vCenter=true&width=760&lines=Manual+QA+%7C+Growing+Towards+SDET;Java+%7C+Selenium+%7C+SQL+%7C+API+Testing;Project+Coordination+%7C+Agile+%7C+Scrum" alt="Animated introduction: Manual QA, growing towards SDET, Java, Selenium, SQL, API testing, project coordination and Scrum" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rishabh-singh-2715bb268/">
@@ -14,64 +16,64 @@
 
 ## About Me
 
-I'm a software professional with **3.5 years of overall experience** across software project coordination, team collaboration and quality assurance. My background combines **hands-on manual testing** with experience coordinating software projects and teams, and I am now focused on growing into an **SDET / QA Automation Engineer** role.
+I'm a software professional with **3.5 years of overall experience** across software project coordination, team collaboration and quality assurance. My background combines **manual testing** with hands-on project and team coordination, and I am focused on growing into an **SDET / QA Automation Engineer** role.
 
-I have coordinated teams of **21–50 people** across project work, including freelance engagements. My responsibilities have included organising daily stand-ups, sprint planning, task allocation, progress tracking, sprint reviews and retrospectives, stakeholder communication, and coordinating delivery against timelines.
+I have led and coordinated teams of **21–50 people**, including across freelance engagements and multiple software projects. I organise project work and Scrum activities, assign tasks, track progress, follow up on deliverables and help keep work aligned with agreed priorities and timelines. I also coordinate communication across team members, clients and stakeholders to keep everyone aligned and drive work through to completion.
 
-I bring a delivery-focused and collaborative approach to software quality: understanding requirements, communicating issues clearly, working with developers and stakeholders, and helping teams keep work organised and moving forward.
-
-My technical learning focus is **Java, Selenium, SQL and API testing**. I am strengthening my automation skills while building on my experience in manual testing and software project delivery.
+My technical focus is **Java, Selenium, SQL and API testing**. I am building on my manual testing experience while strengthening my automation and quality engineering skills.
 
 ## What I Bring
 
-- **Manual testing:** Practical experience testing software and communicating defects and observations.
-- **Team coordination:** Coordinated teams of 21–50 people around project priorities and shared deliverables.
-- **Agile / Scrum activities:** Organised daily stand-ups, sprint planning, sprint reviews and retrospectives.
-- **Task and delivery management:** Assigned tasks, monitored progress, followed up on work and coordinated timelines.
-- **Stakeholder communication:** Participated in client and stakeholder discussions to keep expectations and project work aligned.
-- **Freelance project experience:** Worked across multiple software projects and collaborated with teams on different product goals.
-- **Quality engineering direction:** Developing skills in Java, Selenium, API testing and SQL to progress toward SDET / QA Automation roles.
+- **Manual QA:** Practical experience with manual software testing, reviewing behaviour and communicating issues.
+- **Team leadership & coordination:** Led and coordinated teams of 21–50 people around shared goals, priorities and deliverables.
+- **Agile / Scrum:** Organised daily stand-ups, sprint planning, sprint reviews and retrospectives.
+- **Project delivery:** Assigned tasks, monitored progress, followed up on dependencies and coordinated delivery against timelines.
+- **Stakeholder communication:** Participated in client and stakeholder meetings and helped keep expectations and project execution aligned.
+- **Freelance & multi-project experience:** Worked across multiple software projects and collaborated with teams on different product goals.
+- **Quality engineering direction:** Developing Java, Selenium, API testing and SQL skills to progress toward SDET / QA Automation roles.
 
 ## Project Experience
 
 ### AI-assisted fitness and exercise platform
-Contributed to project work for an AI-enabled exercise platform designed to observe and learn an individual's workout movements, maintain activity logs and support personalised exercise plans.
+Contributed to project work for an AI-enabled exercise platform designed to understand an individual's workout movements, maintain activity logs and support personalised exercise plans.
 
 ### InterLeap — practical learning platform
-Worked with a team on an education platform focused on practical, guided learning. The product concept includes coding practice, structured learning paths and AI-assisted doubt resolution for students.
+Worked with a team on an education platform focused on practical, guided learning. The product is designed to provide structured learning paths, coding practice and AI-assisted doubt resolution for students.
 
 ### EasyIO — physiotherapy support platform
-Worked with a team on an AI-enabled platform connecting physiotherapists and patients. The product is designed to guide patients through prescribed exercises, record exercise activity and help physiotherapists review progress and provide follow-up guidance remotely.
+Worked with a team on an AI-enabled platform connecting physiotherapists and patients. The product is designed to guide patients through prescribed exercises, record activity and help physiotherapists review progress and provide follow-up guidance remotely.
 
-*These are project contributions and product descriptions, not claims that every feature is already released or that I personally built the AI or automation components.*
+*These descriptions summarise the products and my project involvement. They do not imply that every feature is already released or that I personally developed the AI components.*
 
 ## Technical Skills & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,selenium,postgres,mysql,postman,git,github,vscode&perline=8" alt="Java, Selenium, PostgreSQL, MySQL, Postman, Git, GitHub and VS Code" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,selenium,postgres,mysql,postman,git,github,jira,vscode,linux,apple&perline=8" alt="Java, Selenium, PostgreSQL, MySQL, Postman, Git, GitHub, Jira, VS Code, Linux and macOS icons" />
 </p>
 
-| Area | Technologies / Focus |
+| Area | Technologies / Tools |
 |---|---|
 | Programming | Java |
-| Testing | Manual testing; learning test automation |
+| Testing | Manual testing; developing test automation skills |
 | UI automation | Selenium WebDriver |
-| API testing | API testing; Postman practice |
+| API testing | API testing; Postman |
 | Database | SQL, PostgreSQL, MySQL |
-| Tools & workflow | Git, GitHub, VS Code, Agile / Scrum |
+| Project & work management | Jira, Zoho platforms |
+| Version control & IDE | Git, GitHub, VS Code |
+| Operating systems | Working familiarity with macOS, Windows and Linux |
+| Ways of working | Agile, Scrum, sprint planning, task tracking and delivery coordination |
 
-*My current technical career focus is Java-based test automation and quality engineering. I distinguish my hands-on testing experience from technologies I am actively learning.*
+*I describe tools and technologies according to my current practical exposure and learning stage.*
 
 ## Selected GitHub Projects & Learning
 
 | Repository | Focus |
 |---|---|
-| [ShopSmart DB](https://github.com/singhrishabhj/shopsmart-db-postgresql) | PostgreSQL database design and QA-oriented SQL validation |
+| [ShopSmart DB](https://github.com/singhrishabhj/shopsmart-db-postgresql) | PostgreSQL schema, sample data and QA-oriented SQL validation queries |
 | [Java SDET Daily Tracker](https://github.com/singhrishabhj/java-sdet-daily-tracker) | Structured practice in Core Java and SDET fundamentals |
-| [API-Mastery](https://github.com/singhrishabhj/API-Mastery) | API learning roadmap, HTTP concepts and testing tools |
+| [Total Automation Lab](https://github.com/singhrishabhj/total-automation-lab) | Maven and TestNG automation learning notes |
+| [API-Mastery](https://github.com/singhrishabhj/API-Mastery) | API concepts, HTTP fundamentals and testing-tool learning |
 | [JavaPrep](https://github.com/singhrishabhj/JavaPrep) | Java fundamentals and problem-solving practice |
-| [Java Shell Challenge](https://github.com/singhrishabhj/codecrafters-shell-java) | Java-based command-line project practice |
-| [SwiftMarkify](https://github.com/singhrishabhj/SwiftMarkify) | File-to-Markdown conversion project |
 
 ## Current Learning Journey
 
@@ -83,7 +85,7 @@ Worked with a team on an AI-enabled platform connecting physiotherapists and pat
 
 ## Let's Connect
 
-I'm interested in **SDET, QA Automation and Automation Test Engineer opportunities** in India and internationally, including remote roles. I bring a combination of manual testing experience, a growing automation skill set, and practical experience coordinating software teams and project delivery.
+I'm interested in **Manual QA, SDET, QA Automation and Automation Test Engineer opportunities** in India and internationally, including remote roles. I bring a combination of manual testing experience, a growing automation skill set, and practical experience leading and coordinating software teams and project delivery.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/rishabh-singh-2715bb268/">
@@ -96,4 +98,4 @@ I'm interested in **SDET, QA Automation and Automation Test Engineer opportuniti
 
 ---
 
-<p align="center"><i>Combining quality, collaboration and disciplined delivery to build better software.</i></p>
+<p align="center"><i>Quality-minded. Delivery-focused. Built around collaboration and continuous learning.</i></p>
