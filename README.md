@@ -1,40 +1,42 @@
-# Hi there! 👋 I'm Rishabh Singh!
+# Rishabh Singh
+### SDET | Automation Test Engineer
 
-I'm a passionate developer and former Project Manager with a knack for creating innovative tools and solutions. Here's a little about me and what I love working on:
+I am a software professional with **3.5 years of experience**, currently focused on building my career in **Software Development Engineering in Test (SDET)** and test automation.
 
-## 🚀 About Me
-💻 I enjoy building software and web applications. As a former Project Manager, I have extensive experience in leading teams and overseeing development projects. Currently, I’m working on Swiftmarkify, an innovative online tool for converting files to Markdown format. I’m also expanding my skills by learning Java for backend development and enhancing my JavaScript expertise. My passion lies in solving real-world problems through programming and striving to make life easier for users.
+I am strengthening my practical skills in Java, Selenium, SQL and API testing, with an emphasis on writing maintainable tests, understanding application behaviour and improving software quality.
 
-## 🛠️ Skills & Tools
-- **Languages**: Java, JavaScript, PHP, MySQL, Markdown
-- **Frontend**: HTML, CSS, JavaScript
-- **Backend**: Java, PHP, Node.js (learning)
-- **Tools**: Git, GitHub, VS Code, Agile methodologies
+## Technical Focus
 
-## 🌱 Ongoing Projects
-- **Shell**: Building a custom shell in Java.
-- **DSA Prep**: Preparing and learing Data Structure and Algorithms.
-- **JS 30 Days Challenge**: Improving JavaScript skills with daily coding challenges.
+- **Programming:** Java
+- **UI Automation:** Selenium WebDriver
+- **API Testing:** API testing fundamentals and practice
+- **Database:** SQL
+- **Version Control:** Git and GitHub
 
-## 📫 Get in Touch
-<div style="display: flex; gap: 10px;">
-  <a href="https://www.linkedin.com/in/rishabh-singh-2715bb268/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-%230A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:singhrishabhj19@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Email%20Me-%23D14836?style=flat&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</div>
+## Selected Work & Learning
 
-## 🌐 My Developer Roadmap
+| Repository | Focus |
+|---|---|
+| [ShopSmart DB](https://github.com/singhrishabhj/shopsmart-db-postgresql) | PostgreSQL, relational design and QA-oriented SQL validation |
+| [Java + SDET Daily Tracker](https://github.com/singhrishabhj/java-sdet-daily-tracker) | Core Java and SDET interview preparation |
+| [API-Mastery](https://github.com/singhrishabhj/API-Mastery) | API concepts, HTTP and hands-on learning |
+| [JavaPrep](https://github.com/singhrishabhj/JavaPrep) | Java fundamentals and problem-solving |
+| [Java Shell Challenge](https://github.com/singhrishabhj/codecrafters-shell-java) | Java programming practice |
 
-[![roadmap.sh](https://roadmap.sh/card/wide/66e53a66f34c8868ec26a7be?variant=dark&roadmaps=java)](https://roadmap.sh)
+## Current Learning Goals
 
+- Strengthen Core Java and object-oriented programming
+- Develop reliable UI automation using Selenium
+- Build API testing skills and automated API test coverage
+- Improve SQL and database testing
+- Learn test framework design, reporting and CI/CD workflows
+- Build practical projects that demonstrate quality engineering skills
 
-## Git Languages and Stats
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=singhrishabhj&layout=compact&langs_count=6&theme=radical)
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=singhrishabhj&show_icons=true&theme=radical)
+## Connect
 
+- [LinkedIn](https://www.linkedin.com/in/rishabh-singh-2715bb268/)
+- [GitHub](https://github.com/singhrishabhj)
 
+---
 
-
+*Focused on continuous learning, practical engineering and building software quality into the development process.*
