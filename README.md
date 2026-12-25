@@ -14,19 +14,19 @@
 
 ## About Me
 
-I'm a software professional with **3.5 years of experience** and a background that combines **project management, team leadership and software development learning**. I am now focused on growing into an **SDET / Automation Test Engineer** role.
+I'm a software professional with **3.5 years of experience** and a background that combines **project management, team leadership and software development**. I am now focused on growing into an **SDET / Automation Test Engineer** role.
 
-Before focusing my career on quality engineering, I worked as a **Project Manager**, leading teams and overseeing development projects. That experience shaped how I approach engineering: communicate clearly, collaborate with people, organize work, take ownership and keep delivery goals in view.
+My previous experience as a **Project Manager** involved leading teams and overseeing development projects. It taught me to bring people together, communicate clearly, coordinate work, take ownership and keep project goals and delivery in focus. I see these as valuable strengths in quality engineering, where effective testing depends on close collaboration with developers, product teams and other stakeholders.
 
-On the technical side, I am building practical capability in **Java, Selenium, SQL and API testing**. I enjoy understanding how applications work, solving problems and developing a quality-first mindset throughout the software development process.
+Alongside that experience, I am developing practical capability in **Java, Selenium, SQL and API testing**. I enjoy understanding how applications work, solving problems and building a quality-first mindset throughout the software development process.
 
 ## What I Bring
 
-- **Quality engineering focus:** Building knowledge and hands-on practice in UI automation, API testing and database validation.
-- **Team leadership:** Previous experience leading teams and working collaboratively toward project goals.
-- **Project coordination:** Background overseeing development projects and keeping work aligned with delivery objectives.
-- **Engineering mindset:** Continuous learning, structured problem-solving and ownership of outcomes.
-- **Collaboration:** Comfortable working across technical and non-technical teams.
+- **Team leadership:** Experience leading teams and working collaboratively toward shared project goals.
+- **Project management:** Background overseeing development projects and coordinating work through delivery.
+- **Cross-functional collaboration:** Communication and coordination across technical and non-technical teams.
+- **Quality engineering focus:** Building hands-on skills in UI automation, API testing and database validation.
+- **Ownership and problem-solving:** Organised execution, continuous learning and attention to outcomes.
 
 ## Technical Skills & Tools
 
@@ -43,17 +43,18 @@ On the technical side, I am building practical capability in **Java, Selenium, S
 | Web technologies | HTML, CSS, PHP; Node.js learning |
 | Tools & workflow | Git, GitHub, VS Code, Agile methodologies |
 
-*My current career focus is Java-based test automation and quality engineering. The other technologies reflect previous development exposure and ongoing learning—not a claim of equal proficiency across the stack.*
+*My current career focus is Java-based test automation and quality engineering. Other technologies reflect previous development exposure and ongoing learning—not a claim of equal proficiency across the stack.*
 
-## Selected Repositories
+## Selected Projects & Learning
 
-| Project | What it covers |
+| Project | Focus |
 |---|---|
 | [ShopSmart DB](https://github.com/singhrishabhj/shopsmart-db-postgresql) | PostgreSQL database design and QA-oriented SQL validation ideas |
 | [Java SDET Daily Tracker](https://github.com/singhrishabhj/java-sdet-daily-tracker) | Structured practice in Core Java and SDET fundamentals |
 | [API-Mastery](https://github.com/singhrishabhj/API-Mastery) | API learning roadmap, HTTP concepts and testing tools |
 | [JavaPrep](https://github.com/singhrishabhj/JavaPrep) | Java fundamentals and problem-solving practice |
 | [Java Shell Challenge](https://github.com/singhrishabhj/codecrafters-shell-java) | Java-based command-line project practice |
+| [SwiftMarkify](https://github.com/singhrishabhj/SwiftMarkify) | File-to-Markdown conversion project |
 
 ## Current Learning Journey
 
