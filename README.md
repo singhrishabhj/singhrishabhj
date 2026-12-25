@@ -1,7 +1,7 @@
 <!-- Profile README for github.com/singhrishabhj -->
 
 <h1 align="center">Hi, I'm Rishabh Singh 👋</h1>
-<h3 align="center">SDET | Automation Test Engineer | Project & Team Leadership</h3>
+<h3 align="center">SDET / Automation Test Engineer | Project Coordination | Team Leadership</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/rishabh-singh-2715bb268/">
@@ -14,36 +14,36 @@
 
 ## About Me
 
-I'm a software professional with **3.5 years of experience** and a background that combines **project management, team leadership and software development**. I am now focused on growing into an **SDET / Automation Test Engineer** role.
+I'm a software professional with **3.5 years of overall experience**, combining a background in **project management and team leadership** with a growing focus on **Software Development Engineering in Test (SDET)** and test automation.
 
-My previous experience as a **Project Manager** involved leading teams and overseeing development projects. It taught me to bring people together, communicate clearly, coordinate work, take ownership and keep project goals and delivery in focus. I see these as valuable strengths in quality engineering, where effective testing depends on close collaboration with developers, product teams and other stakeholders.
+In my management experience, I led and coordinated a team, organised project work and Scrum activities, assigned tasks, followed up on progress, and kept deliverables aligned with agreed timelines. I worked to keep communication clear, coordinate people around shared priorities and drive work through to completion.
 
-Alongside that experience, I am developing practical capability in **Java, Selenium, SQL and API testing**. I enjoy understanding how applications work, solving problems and building a quality-first mindset throughout the software development process.
+I am now applying that same structured, collaborative approach to quality engineering. My technical focus is **Java, Selenium, SQL and API testing**. I am building practical skills in test automation, application behaviour analysis and database validation.
 
 ## What I Bring
 
-- **Team leadership:** Experience leading teams and working collaboratively toward shared project goals.
-- **Project management:** Background overseeing development projects and coordinating work through delivery.
-- **Cross-functional collaboration:** Communication and coordination across technical and non-technical teams.
-- **Quality engineering focus:** Building hands-on skills in UI automation, API testing and database validation.
-- **Ownership and problem-solving:** Organised execution, continuous learning and attention to outcomes.
+- **Team coordination:** Experience managing a team, distributing responsibilities and keeping people aligned on priorities.
+- **Scrum and delivery coordination:** Organising Scrum activities, tracking progress and helping work move toward agreed milestones.
+- **Task and timeline management:** Assigning and following up on tasks, monitoring completion and coordinating delivery.
+- **Stakeholder collaboration:** Clear communication and coordination across people involved in a project.
+- **Quality engineering focus:** Developing hands-on skills in UI automation, API testing and database validation.
+- **Ownership and problem-solving:** A delivery-focused mindset, structured execution and continuous learning.
 
 ## Technical Skills & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,selenium,postgres,mysql,postman,git,github,js,php,html,css,nodejs,vscode&perline=7" alt="Java, Selenium, PostgreSQL, MySQL, Postman, Git, GitHub, JavaScript, PHP, HTML, CSS, Node.js and VS Code" />
+  <img src="https://skillicons.dev/icons?i=java,selenium,postgres,mysql,postman,git,github,vscode&perline=8" alt="Java, Selenium, PostgreSQL, MySQL, Postman, Git, GitHub and VS Code" />
 </p>
 
 | Area | Technologies / Focus |
 |---|---|
-| Programming | Java, JavaScript |
+| Programming | Java |
 | UI automation | Selenium WebDriver |
-| API testing | API testing concepts and Postman practice |
+| API testing | API testing and Postman practice |
 | Database | SQL, PostgreSQL, MySQL |
-| Web technologies | HTML, CSS, PHP; Node.js learning |
-| Tools & workflow | Git, GitHub, VS Code, Agile methodologies |
+| Tools & workflow | Git, GitHub, VS Code, Scrum / Agile project coordination |
 
-*My current career focus is Java-based test automation and quality engineering. Other technologies reflect previous development exposure and ongoing learning—not a claim of equal proficiency across the stack.*
+*My current technical career focus is Java-based test automation and quality engineering. I distinguish my hands-on learning areas from professional management experience.*
 
 ## Selected Projects & Learning
 
@@ -67,7 +67,7 @@ Alongside that experience, I am developing practical capability in **Java, Selen
 
 ## Let's Connect
 
-I'm interested in **SDET, QA Automation and Automation Test Engineer opportunities** in India and internationally, including remote roles.
+I'm interested in **SDET, QA Automation and Automation Test Engineer opportunities** in India and internationally, including remote roles. I bring a combination of technical quality-engineering focus, team coordination and project delivery experience.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/rishabh-singh-2715bb268/">
